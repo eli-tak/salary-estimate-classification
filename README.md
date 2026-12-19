@@ -5,12 +5,12 @@ An educational machine learning project classifying job-posting salary estimates
 ## Files
 
 - `salary_analysis.ipynb`: data cleaning, model comparison, and evaluation.
-- `df.csv`: input data, required alongside the notebook but not necessarily distributed in this repository.
+- `df.csv`: input data, required alongside the notebook (see [Data source](#data-source)).
 - `requirements.txt`: dependencies for the tested environment.
 
 ## Run
 
-Use Python 3, obtain the input file separately if it is not included, and put `df.csv` in the same directory as the notebook. From that directory, run:
+Use Python 3 and keep `df.csv` in the same directory as the notebook. From that directory, run:
 
 ```bash
 pip install -r requirements.txt
@@ -34,4 +34,4 @@ In the recorded run, the training median was $101.5K. Random forest was selected
 
 ## Data source
 
-The provenance, collection period and redistribution license of the supplied `df.csv` have not been verified. Confirm the source, publication rights and whether the data contains personal information before publishing it.
+`df.csv` was provided as course material in a data science course. It contains data science job postings with Glassdoor salary estimates (job title, company, location, size, industry and similar fields); it has no information about individual employees. It is shared here only for learning and to make the notebook reproducible. The original collector and license are not documented. If you are the rights holder and want it removed, please open an issue.
